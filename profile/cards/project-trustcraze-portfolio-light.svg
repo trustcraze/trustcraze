@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="212" viewBox="0 0 630 212" role="img" aria-label="Trustcraze Portfolio"><title>Trustcraze Portfolio</title><style>
+    text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }
+    .sq { animation: build 12s ease-in-out infinite; }
+    .fade { animation: build 12s ease-in-out infinite; }
+    .type { animation: typein 12s steps(28) infinite; }
+    .slide { animation: slidein 12s ease-out infinite; }
+    .flip { transform-box: fill-box; transform-origin: center;
+             animation: flipin 12s ease-out infinite; }
+    .drop { animation: dropin 12s ease-out infinite; }
+    @keyframes build {
+      0% { opacity: 0; } 7% { opacity: 1; }
+      92% { opacity: 1; } 100% { opacity: 0; }
+    }
+    @keyframes typein {
+      0% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      12% { clip-path: inset(0 0 0 0); opacity: 1; }
+      92% { clip-path: inset(0 0 0 0); opacity: 1; }
+      100% { clip-path: inset(0 0 0 0); opacity: 0; }
+    }
+    @keyframes slidein {
+      0% { opacity: 0; transform: translateX(-26px); }
+      9% { opacity: 1; transform: translateX(0); }
+      92% { opacity: 1; transform: translateX(0); }
+      100% { opacity: 0; transform: translateX(0); }
+    }
+    @keyframes flipin {
+      0% { opacity: 0; transform: rotateX(88deg); }
+      8% { opacity: 1; transform: rotateX(0deg); }
+      92% { opacity: 1; transform: rotateX(0deg); }
+      100% { opacity: 0; transform: rotateX(0deg); }
+    }
+    @keyframes dropin {
+      0% { opacity: 0; transform: translateY(-14px); }
+      8% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .fade, .type, .slide, .flip, .drop { animation: none; }
+    }
+    </style><rect x="1" y="1" width="628" height="210" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/><rect class="sq" style="animation-delay:0.00s" x="36.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.03s" x="59.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#40C463"/><rect class="sq" style="animation-delay:0.05s" x="82.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.08s" x="105.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.10s" x="128.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.12s" x="151.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#40C463"/><rect class="sq" style="animation-delay:0.15s" x="174.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.18s" x="197.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#EBEDF0"/><rect class="sq" style="animation-delay:0.20s" x="220.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.23s" x="243.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.25s" x="266.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.28s" x="289.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.30s" x="312.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.33s" x="335.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#EBEDF0"/><rect class="sq" style="animation-delay:0.35s" x="358.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#EBEDF0"/><rect class="sq" style="animation-delay:0.38s" x="381.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.40s" x="404.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.43s" x="427.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.45s" x="450.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.48s" x="473.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.50s" x="496.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.53s" x="519.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#30A14E"/><rect class="sq" style="animation-delay:0.55s" x="542.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#EBEDF0"/><rect class="sq" style="animation-delay:0.58s" x="565.0" y="30.0" width="16.0" height="16.0" rx="3.5" fill="#9BE9A8"/><text class="slide" style="animation-delay:0.35s" x="36" y="92" font-size="29" font-weight="700" fill="#1F2328" text-anchor="start">Trustcraze Portfolio</text><text class="fade" style="animation-delay:0.55s" x="36" y="128" font-size="21" font-weight="400" fill="#656D76" text-anchor="start">My work, story and services — channel</text><text class="fade" style="animation-delay:0.70s" x="36" y="158" font-size="21" font-weight="400" fill="#656D76" text-anchor="start">operations &amp; content systems.</text><rect class="drop" style="animation-delay:0.85s" x="36.0" y="168.0" width="16.0" height="16.0" rx="3.5" fill="#216E39"/><text class="fade" style="animation-delay:0.90s" x="62" y="183" font-size="20" font-weight="400" fill="#1F2328" text-anchor="start">Web</text><g class="fade" style="animation-delay:1.0s"><rect x="115" y="160" width="134" height="32" rx="16" fill="none" stroke="#D0D7DE"/><text x="182.0" y="182" font-size="18" fill="#656D76" text-anchor="middle">Portfolio</text></g><g class="fade" style="animation-delay:1.0s"><rect x="261" y="160" width="146" height="32" rx="16" fill="none" stroke="#D0D7DE"/><text x="334.0" y="182" font-size="18" fill="#656D76" text-anchor="middle">Trustcraze</text></g></svg>

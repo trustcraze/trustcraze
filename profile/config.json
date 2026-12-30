@@ -1,0 +1,214 @@
+{
+  "about": [
+    {
+      "date": "today",
+      "message": "Building Steel and Salt — US military documentary channel"
+    },
+    {
+      "date": "this week",
+      "message": "Running Trustcraze — channel ops, thumbnails & content systems"
+    },
+    {
+      "date": "2026",
+      "message": "Automating video pipelines with AI agents, Python & FFmpeg"
+    },
+    {
+      "date": "background",
+      "message": "BA graduate · Hindi / English · customer-support background"
+    }
+  ],
+  "brand": "Trustcraze",
+  "colors": {
+    "dark": {
+      "avatarShades": [
+        "#161B22",
+        "#0B2E1B",
+        "#0E4429",
+        "#006D32",
+        "#1B8A3A",
+        "#26A641",
+        "#39D353"
+      ],
+      "border": "#30363D",
+      "card": "#0D1117",
+      "secondary": "#8B949E",
+      "squares": [
+        "#161B22",
+        "#0E4429",
+        "#006D32",
+        "#26A641",
+        "#39D353"
+      ],
+      "text": "#E6EDF3"
+    },
+    "light": {
+      "avatarShades": [
+        "#EBEDF0",
+        "#C6F3CE",
+        "#9BE9A8",
+        "#65D57C",
+        "#40C463",
+        "#30A14E",
+        "#216E39"
+      ],
+      "border": "#D0D7DE",
+      "card": "#FFFFFF",
+      "secondary": "#656D76",
+      "squares": [
+        "#EBEDF0",
+        "#9BE9A8",
+        "#40C463",
+        "#30A14E",
+        "#216E39"
+      ],
+      "text": "#1F2328"
+    }
+  },
+  "fullName": "Karan Singh",
+  "links": [
+    {
+      "label": "YouTube",
+      "mark": "YT",
+      "url": "https://www.youtube.com/@steelandsaltTV"
+    },
+    {
+      "label": "Instagram",
+      "mark": "IG",
+      "url": "https://instagram.com/steelandsalt.tv"
+    },
+    {
+      "label": "Portfolio",
+      "mark": "TC",
+      "url": "https://karan-singh-operations.lovable.app"
+    },
+    {
+      "label": "GitHub",
+      "mark": "GH",
+      "url": "https://github.com/trustcraze"
+    }
+  ],
+  "location": "Kota, Rajasthan, India",
+  "name": "KARAN",
+  "projects": [
+    {
+      "description": "US military documentary channel — daily long videos + Shorts, run end to end.",
+      "language": "YouTube",
+      "name": "Steel and Salt",
+      "tags": [
+        "Documentary",
+        "Shorts",
+        "English"
+      ],
+      "url": "https://www.youtube.com/@steelandsaltTV"
+    },
+    {
+      "description": "English cold-case documentary — real footage, maps & public records only.",
+      "language": "YouTube",
+      "name": "Kaala Sach",
+      "tags": [
+        "Cold Case",
+        "Documentary"
+      ],
+      "url": "https://www.youtube.com/@kaalasachfile"
+    },
+    {
+      "description": "My work, story and services — channel operations & content systems.",
+      "language": "Web",
+      "name": "Trustcraze Portfolio",
+      "tags": [
+        "Portfolio",
+        "Trustcraze"
+      ],
+      "url": "https://karan-singh-operations.lovable.app"
+    },
+    {
+      "description": "Reels, photo posts and stories cut separately for Instagram.",
+      "language": "Instagram",
+      "name": "Steel and Salt · Instagram",
+      "tags": [
+        "Reels",
+        "Social"
+      ],
+      "url": "https://instagram.com/steelandsalt.tv"
+    }
+  ],
+  "role": "YouTube Operations · AI Automation",
+  "stack": [
+    {
+      "items": [
+        {
+          "label": "YT Studio",
+          "mark": "YT"
+        },
+        {
+          "label": "CapCut",
+          "mark": "CC"
+        },
+        {
+          "label": "FFmpeg",
+          "mark": "FF"
+        },
+        {
+          "label": "ElevenLabs",
+          "mark": "11"
+        },
+        {
+          "label": "Firefly",
+          "mark": "Af"
+        },
+        {
+          "label": "Meta Suite",
+          "mark": "M"
+        },
+        {
+          "label": "Instagram",
+          "mark": "IG"
+        },
+        {
+          "label": "Facebook",
+          "mark": "FB"
+        }
+      ],
+      "title": "01 · Video & Channel Ops"
+    },
+    {
+      "items": [
+        {
+          "label": "Python",
+          "mark": "Py"
+        },
+        {
+          "label": "JavaScript",
+          "mark": "JS"
+        },
+        {
+          "label": "HTML5",
+          "mark": "H5"
+        },
+        {
+          "label": "CSS3",
+          "mark": "C3"
+        },
+        {
+          "label": "Node.js",
+          "mark": "Nd"
+        },
+        {
+          "label": "GH Actions",
+          "mark": "GA"
+        },
+        {
+          "label": "Claude",
+          "mark": "Cl"
+        },
+        {
+          "label": "Lovable",
+          "mark": "Lv"
+        }
+      ],
+      "title": "02 · AI, Code & Automation"
+    }
+  ],
+  "tagline": "$ whoami  ->  building channels that earn",
+  "username": "trustcraze"
+}

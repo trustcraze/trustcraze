@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="310" viewBox="0 0 630 310" role="img" aria-label="GitHub stats"><title>GitHub stats</title><style>
+    text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }
+    .sq { animation: build 12s ease-in-out infinite; }
+    .fade { animation: build 12s ease-in-out infinite; }
+    .type { animation: typein 12s steps(28) infinite; }
+    .slide { animation: slidein 12s ease-out infinite; }
+    .flip { transform-box: fill-box; transform-origin: center;
+             animation: flipin 12s ease-out infinite; }
+    .drop { animation: dropin 12s ease-out infinite; }
+    @keyframes build {
+      0% { opacity: 0; } 7% { opacity: 1; }
+      92% { opacity: 1; } 100% { opacity: 0; }
+    }
+    @keyframes typein {
+      0% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      12% { clip-path: inset(0 0 0 0); opacity: 1; }
+      92% { clip-path: inset(0 0 0 0); opacity: 1; }
+      100% { clip-path: inset(0 0 0 0); opacity: 0; }
+    }
+    @keyframes slidein {
+      0% { opacity: 0; transform: translateX(-26px); }
+      9% { opacity: 1; transform: translateX(0); }
+      92% { opacity: 1; transform: translateX(0); }
+      100% { opacity: 0; transform: translateX(0); }
+    }
+    @keyframes flipin {
+      0% { opacity: 0; transform: rotateX(88deg); }
+      8% { opacity: 1; transform: rotateX(0deg); }
+      92% { opacity: 1; transform: rotateX(0deg); }
+      100% { opacity: 0; transform: rotateX(0deg); }
+    }
+    @keyframes dropin {
+      0% { opacity: 0; transform: translateY(-14px); }
+      8% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .fade, .type, .slide, .flip, .drop { animation: none; }
+    }
+    </style><rect x="1" y="1" width="628" height="308" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/><text class="fade" style="animation-delay:0.10s" x="40" y="56" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="start">GitHub stats</text><rect class="drop" style="animation-delay:0.30s" x="52.0" y="230.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.39s" x="52.0" y="208.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.48s" x="52.0" y="186.0" width="21.0" height="21.0" rx="4.6" fill="#006D32"/><rect class="drop" style="animation-delay:0.57s" x="52.0" y="164.0" width="21.0" height="21.0" rx="4.6" fill="#006D32"/><rect class="drop" style="animation-delay:0.66s" x="52.0" y="142.0" width="21.0" height="21.0" rx="4.6" fill="#26A641"/><rect class="drop" style="animation-delay:0.75s" x="52.0" y="120.0" width="21.0" height="21.0" rx="4.6" fill="#26A641"/><text class="fade" style="animation-delay:0.50s" x="62" y="106" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="middle">128</text><text class="fade" style="animation-delay:0.60s" x="62" y="282" font-size="19" font-weight="400" fill="#8B949E" text-anchor="middle">Commits</text><rect class="drop" style="animation-delay:0.45s" x="164.0" y="230.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.54s" x="164.0" y="208.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.63s" x="164.0" y="186.0" width="21.0" height="21.0" rx="4.6" fill="#006D32"/><rect class="drop" style="animation-delay:0.72s" x="164.0" y="164.0" width="21.0" height="21.0" rx="4.6" fill="#006D32"/><text class="fade" style="animation-delay:0.65s" x="174" y="150" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="middle">14</text><text class="fade" style="animation-delay:0.75s" x="174" y="282" font-size="19" font-weight="400" fill="#8B949E" text-anchor="middle">PRs</text><rect class="drop" style="animation-delay:0.60s" x="276.0" y="230.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.69s" x="276.0" y="208.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.78s" x="276.0" y="186.0" width="21.0" height="21.0" rx="4.6" fill="#006D32"/><text class="fade" style="animation-delay:0.80s" x="286" y="172" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="middle">9</text><text class="fade" style="animation-delay:0.90s" x="286" y="282" font-size="19" font-weight="400" fill="#8B949E" text-anchor="middle">Issues</text><rect class="drop" style="animation-delay:0.75s" x="388.0" y="230.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.84s" x="388.0" y="208.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.93s" x="388.0" y="186.0" width="21.0" height="21.0" rx="4.6" fill="#006D32"/><text class="fade" style="animation-delay:0.95s" x="398" y="172" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="middle">6</text><text class="fade" style="animation-delay:1.05s" x="398" y="282" font-size="19" font-weight="400" fill="#8B949E" text-anchor="middle">Stars</text><rect class="drop" style="animation-delay:0.90s" x="500.0" y="230.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><rect class="drop" style="animation-delay:0.99s" x="500.0" y="208.0" width="21.0" height="21.0" rx="4.6" fill="#0E4429"/><text class="fade" style="animation-delay:1.10s" x="510" y="194" font-size="26" font-weight="700" fill="#E6EDF3" text-anchor="middle">5</text><text class="fade" style="animation-delay:1.20s" x="510" y="282" font-size="19" font-weight="400" fill="#8B949E" text-anchor="middle">Repos</text><text class="fade" style="animation-delay:0.40s" x="590" y="56" font-size="17" font-weight="400" fill="#8B949E" text-anchor="end">sample data</text></svg>

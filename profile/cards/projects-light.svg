@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="118" viewBox="0 0 1280 118" role="img" aria-label="Featured work"><title>Featured work</title><style>
+    text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }
+    .sq { animation: build 12s ease-in-out infinite; }
+    .fade { animation: build 12s ease-in-out infinite; }
+    .type { animation: typein 12s steps(28) infinite; }
+    .slide { animation: slidein 12s ease-out infinite; }
+    .flip { transform-box: fill-box; transform-origin: center;
+             animation: flipin 12s ease-out infinite; }
+    .drop { animation: dropin 12s ease-out infinite; }
+    @keyframes build {
+      0% { opacity: 0; } 7% { opacity: 1; }
+      92% { opacity: 1; } 100% { opacity: 0; }
+    }
+    @keyframes typein {
+      0% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      12% { clip-path: inset(0 0 0 0); opacity: 1; }
+      92% { clip-path: inset(0 0 0 0); opacity: 1; }
+      100% { clip-path: inset(0 0 0 0); opacity: 0; }
+    }
+    @keyframes slidein {
+      0% { opacity: 0; transform: translateX(-26px); }
+      9% { opacity: 1; transform: translateX(0); }
+      92% { opacity: 1; transform: translateX(0); }
+      100% { opacity: 0; transform: translateX(0); }
+    }
+    @keyframes flipin {
+      0% { opacity: 0; transform: rotateX(88deg); }
+      8% { opacity: 1; transform: rotateX(0deg); }
+      92% { opacity: 1; transform: rotateX(0deg); }
+      100% { opacity: 0; transform: rotateX(0deg); }
+    }
+    @keyframes dropin {
+      0% { opacity: 0; transform: translateY(-14px); }
+      8% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .fade, .type, .slide, .flip, .drop { animation: none; }
+    }
+    </style><rect x="1" y="1" width="1278" height="116" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/><rect class="sq" style="animation-delay:0.00s" x="52.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#30A14E"/><rect class="sq" style="animation-delay:0.03s" x="74.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.06s" x="96.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#216E39"/><rect class="sq" style="animation-delay:0.09s" x="118.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.12s" x="140.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.15s" x="162.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.18s" x="184.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#30A14E"/><rect class="sq" style="animation-delay:0.21s" x="206.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.24s" x="228.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.27s" x="250.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.30s" x="272.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.33s" x="294.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#216E39"/><rect class="sq" style="animation-delay:0.36s" x="316.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#216E39"/><rect class="sq" style="animation-delay:0.39s" x="338.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.42s" x="360.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.45s" x="382.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.48s" x="404.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#216E39"/><rect class="sq" style="animation-delay:0.51s" x="426.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.54s" x="448.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.57s" x="470.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.60s" x="492.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.63s" x="514.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#216E39"/><rect class="sq" style="animation-delay:0.66s" x="536.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.69s" x="558.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.72s" x="580.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><rect class="sq" style="animation-delay:0.75s" x="602.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.78s" x="624.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#30A14E"/><rect class="sq" style="animation-delay:0.81s" x="646.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#216E39"/><rect class="sq" style="animation-delay:0.84s" x="668.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#40C463"/><rect class="sq" style="animation-delay:0.87s" x="690.0" y="26.0" width="17.0" height="17.0" rx="3.7" fill="#9BE9A8"/><text class="type" style="animation-delay:0.50s" x="52" y="92" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">Featured work</text></svg>
